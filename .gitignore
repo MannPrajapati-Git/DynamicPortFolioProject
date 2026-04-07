@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+dist/
+dist-ssr/
+build/
+*.log
+.vscode/
+.idea/
+.DS_Store
+server/uploads/
+server/server.log
+my-portfolio/dist/
+my-portfolio/node_modules/

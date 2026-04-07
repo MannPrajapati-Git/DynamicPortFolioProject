@@ -1,0 +1,97 @@
+/* animations/IntroAnimation.css */
+
+@keyframes slideInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 0px rgba(165, 85, 247, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(165, 85, 247, 0.8);
+  }
+  100% {
+    box-shadow: 0 0 0px rgba(165, 85, 247, 0.6);
+  }
+}
+
+/* Apply animation classes */
+
+.animate-left {
+  animation: slideInLeft 1s ease-out forwards;
+}
+
+.animate-right {
+  animation: slideInRight 1s ease-out forwards;
+}
+
+
+.profile-image {
+
+  /* Enhanced border glow animation */
+  animation: intenseBorderGlow 2s infinite ease-in-out;
+}
+
+/* Supercharged border glow animation */
+@keyframes intenseBorderGlow {
+  0% {
+    box-shadow: 0 0 300px rgba(168, 85, 247, 0.5),
+                0 0 600px rgba(168, 85, 247, 0.3);
+    border-color: rgba(168, 85, 247, 0.9);
+  }
+  50% {
+    box-shadow: 0 0 500px rgba(168, 85, 247, 0.8),
+                0 0 900px rgba(168, 85, 247, 0.4);
+    border-color: #A855F7;
+  }
+  100% {
+    box-shadow: 0 0 300px rgba(168, 85, 247, 0.5),
+                0 0 600px rgba(168, 85, 247, 0.3);
+    border-color: rgba(168, 85, 247, 0.9);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .profile-image {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+
+/*for buttons*/
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up-button {
+  animation: fadeUp 1s ease-out forwards;
+}
